@@ -8,6 +8,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: unzip -q sakuyaknife-source-v3.zip -d proj
+      - run: sed -i 's/^neo_version=.*/neo_version=21.11.42/' proj/gradle.properties
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
